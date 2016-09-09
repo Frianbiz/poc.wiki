@@ -7,4 +7,7 @@ L'idée est de créer une application mobile (Android et iOS), afin d'envoyer de
 Par la suite, on souhaitera déclencher un message audio en fonction du développeur arrivant. Pour cela, il faudra mettre en place une API.
 Une fois l'application prête et l'API en place, nous pourrons aller plus loins en donnant des informations aux développeurs dès leur arrivée (par exemple, où en est la préparation du café)
 
+Sourced :
+* http://developer.estimote.com/
+
 _Développeurs : Lucas et Loïc_
